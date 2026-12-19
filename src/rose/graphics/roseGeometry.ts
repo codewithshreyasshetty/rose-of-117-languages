@@ -78,20 +78,20 @@ function smoothstep(edge0: number, edge1: number, x: number): number {
 }
 
 // Botanical petal palette: deep velvety shadow creases -> rich rose -> luminous pastel rims
-const C_VELVET_SHADOW = new THREE.Color('#6b0c2c');
-const C_DEEP_CRIMSON = new THREE.Color('#8c143d');
-const C_WINE_BURGUNDY = new THREE.Color('#b52154');
-const C_VIBRANT_MAGENTA = new THREE.Color('#c83e6b');
-const C_RICH_ROSE = new THREE.Color('#d9467a');
-const C_DUSTY_BLUSH = new THREE.Color('#e86a92');
-const C_PASTEL_PINK = new THREE.Color('#ffb3cb');
-const C_PEACH_BLUSH = new THREE.Color('#ffd6e4');
-const C_WHITE_ROSE = new THREE.Color('#fff0f5');
+const C_VELVET_SHADOW = new THREE.Color('#6b0a12');
+const C_DEEP_CRIMSON = new THREE.Color('#8c0f1d');
+const C_WINE_BURGUNDY = new THREE.Color('#c11124');
+const C_VIBRANT_MAGENTA = new THREE.Color('#cf2434');
+const C_RICH_ROSE = new THREE.Color('#e02334');
+const C_DUSTY_BLUSH = new THREE.Color('#ef4444');
+const C_PASTEL_PINK = new THREE.Color('#ffb3ab');
+const C_PEACH_BLUSH = new THREE.Color('#ffd9d4');
+const C_WHITE_ROSE = new THREE.Color('#fff0ee');
 
 // Early bud neon-magenta/hot-pink palette
-const C_BUD_NEON_DEEP = new THREE.Color('#8f114b');
-const C_BUD_HOT_PINK = new THREE.Color('#f74799');
-const C_BUD_LIGHT_NEON = new THREE.Color('#ff85c0');
+const C_BUD_NEON_DEEP = new THREE.Color('#8f0f1f');
+const C_BUD_HOT_PINK = new THREE.Color('#ff2626');
+const C_BUD_LIGHT_NEON = new THREE.Color('#ff6b5e');
 
 // Stem, calyx & leaf bioluminescent emerald/mint palette
 const C_GREEN_DEEP = new THREE.Color('#065f46');
