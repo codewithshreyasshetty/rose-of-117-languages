@@ -56,7 +56,7 @@ function phraseTexture(lang) {
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ctx.direction = lang.rtl ? "rtl" : "ltr";
-  ctx.shadowColor = "rgba(255, 70, 135, 1)";
+  ctx.shadowColor = "rgba(255, 32, 48, 1)";
   ctx.shadowBlur = 34;
   ctx.fillStyle = "#fff";
   ctx.fillText(lang.phrase, c.width / 2, H * 0.53);
@@ -101,7 +101,7 @@ function makeSpot(metadata, roseGroup, langIndex, wantAz) {
   const frame = tw / 0.43; // camera distance that fills ~70% of the width
   const mesh = new THREE.Mesh(
     new THREE.PlaneGeometry(w, h),
-    new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false, color: new THREE.Color("#ffe3ec"), opacity: 0 }),
+    new THREE.MeshBasicMaterial({ map: tex, transparent: true, depthTest: false, depthWrite: false, toneMapped: false, color: new THREE.Color("#ffe0da"), opacity: 0 }),
   );
   mesh.position.copy(best).addScaledVector(normal, 0.05);
   mesh.lookAt(mesh.position.clone().add(normal));
